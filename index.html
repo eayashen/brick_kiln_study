@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brick Kiln Study — Official research website currently under development.">
+  <meta name="color-scheme" content="light dark">
+  <title>Brick Kiln Study — Website Under Development</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b5482a'/%3E%3Crect x='5' y='8' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='8' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='15' width='5' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='12' y='15' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='24' y='15' width='3' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='22' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='22' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="brick-backdrop" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="currentColor" class="brand-bg"/>
+          <rect x="6" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
+          <rect x="17" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
+          <rect x="6" y="14.25" width="4.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
+          <rect x="12.5" y="14.25" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
+          <rect x="23.5" y="14.25" width="2.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
+          <rect x="6" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
+          <rect x="17" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
+        </svg>
+        <span class="brand-name">Brick Kiln Study</span>
+      </div>
+
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Toggle color theme"
+        aria-pressed="false"
+      >
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="hero-card" aria-labelledby="page-title">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-badge" role="status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Website Under Development</span>
+            </div>
+
+            <h1 id="page-title" class="hero-title">
+              Brick Kiln Study
+            </h1>
+
+            <p class="hero-subtitle">
+              Our research portal is currently under development. We are preparing
+              study findings, spatial data, methodology notes, and published
+              documentation for public release.
+            </p>
+
+            <div class="progress-block" aria-label="Site launch progress">
+              <div class="progress-header">
+                <span class="progress-label">Portal Build Status</span>
+                <span class="progress-state">In Progress</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="Development in progress">
+                <div class="progress-bar"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <svg class="kiln-illustration" viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ground line -->
+              <line x1="24" y1="208" x2="256" y2="208" stroke="var(--border-strong)" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Subtle plume -->
+              <path d="M168 48 C168 38, 178 36, 182 28 C186 20, 198 20, 204 14" stroke="var(--accent-soft-stroke)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6" class="smoke-line"/>
+              <path d="M174 54 C178 46, 188 46, 194 38" stroke="var(--accent-soft-stroke)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 5" class="smoke-line-delayed"/>
+
+              <!-- Chimney -->
+              <path d="M156 62 L176 62 L182 146 L150 146 Z" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="153" y="56" width="26" height="6" rx="2" fill="var(--accent)"/>
+              <line x1="154" y1="84" x2="178" y2="84" stroke="var(--border-strong)" stroke-width="1.5"/>
+              <line x1="152" y1="108" x2="180" y2="108" stroke="var(--border-strong)" stroke-width="1.5"/>
+
+              <!-- Main kiln body -->
+              <path d="M56 146 L224 146 L236 208 L44 208 Z" fill="var(--surface-elevated)" stroke="var(--text-primary)" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="52" y="140" width="176" height="8" rx="3" fill="var(--accent)"/>
+
+              <!-- Brick courses inside kiln body -->
+              <rect x="64" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
+              <rect x="93" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+              <rect x="163" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
+              <rect x="192" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+
+              <rect x="56" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+              <rect x="79" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
+              <rect x="177" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
+              <rect x="206" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+
+              <!-- Kiln arch -->
+              <path d="M118 208 L118 178 C118 165.85 127.85 156 140 156 C152.15 156 162 165.85 162 178 L162 208 Z" fill="var(--arch-fill)" stroke="var(--accent)" stroke-width="2"/>
+              <path d="M126 208 L126 181 C126 173.27 132.27 167 140 167 C147.73 167 154 173.27 154 181 L154 208 Z" fill="var(--accent)" opacity="0.22"/>
+
+              <!-- Stacked bricks beside kiln -->
+              <rect x="44" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.85"/>
+              <rect x="70" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.55"/>
+              <rect x="56" y="102" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.7"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="upcoming" aria-labelledby="upcoming-heading">
+        <h2 id="upcoming-heading" class="section-heading">What’s Coming Soon</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              </svg>
+            </div>
+            <h3>Study Overview</h3>
+            <p>Background, research objectives, and methodology behind the Brick Kiln Study.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+                <line x1="9" y1="3" x2="9" y2="18"/>
+                <line x1="15" y1="6" x2="15" y2="21"/>
+              </svg>
+            </div>
+            <h3>Spatial Mapping</h3>
+            <p>Interactive views and regional distributions of surveyed kiln sites.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3>Data &amp; Reports</h3>
+            <p>Key analytical findings, summaries, and downloadable study documentation.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Brick Kiln Study. All rights reserved.</p>
+      <p class="footer-note">Please check back soon for the full launch.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
