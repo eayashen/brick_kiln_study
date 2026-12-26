@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Brick Kiln Study — Official research website currently under development.">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="light">
   <title>Brick Kiln Study — Website Under Development</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b5482a'/%3E%3Crect x='5' y='8' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='8' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='15' width='5' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='12' y='15' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='24' y='15' width='3' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='22' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='22' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b5482a'/%3E%3Crect x='5' y='8' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='8' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='15' width='5' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='12' y='15' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='24' y='15' width='3' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3Crect x='5' y='22' width='10' height='5' rx='1' fill='%23fdf8f4'/%3E%3Crect x='17' y='22' width='10' height='5' rx='1' fill='%23fdf8f4' opacity='.85'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <div class="brick-backdrop" aria-hidden="true"></div>
 
@@ -16,33 +19,17 @@
     <div class="container header-inner">
       <div class="brand">
         <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="7" fill="currentColor" class="brand-bg"/>
-          <rect x="6" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
-          <rect x="17" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
-          <rect x="6" y="14.25" width="4.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
-          <rect x="12.5" y="14.25" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
-          <rect x="23.5" y="14.25" width="2.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
-          <rect x="6" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)"/>
-          <rect x="17" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8"/>
+          <rect width="32" height="32" rx="7" fill="currentColor" class="brand-bg" />
+          <rect x="6" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)" />
+          <rect x="17" y="8" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8" />
+          <rect x="6" y="14.25" width="4.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8" />
+          <rect x="12.5" y="14.25" width="9" height="4.5" rx="1" fill="var(--surface-solid)" />
+          <rect x="23.5" y="14.25" width="2.5" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8" />
+          <rect x="6" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)" />
+          <rect x="17" y="20.5" width="9" height="4.5" rx="1" fill="var(--surface-solid)" opacity="0.8" />
         </svg>
         <span class="brand-name">Brick Kiln Study</span>
       </div>
-
-      <button
-        type="button"
-        class="theme-toggle"
-        id="theme-toggle"
-        aria-label="Toggle color theme"
-        aria-pressed="false"
-      >
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-        </svg>
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
-        </svg>
-      </button>
     </div>
   </header>
 
@@ -62,7 +49,7 @@
 
             <p class="hero-subtitle">
               Our research portal is currently under development. We are preparing
-              study findings, spatial data, methodology notes, and published
+              our brick kiln study website, and published
               documentation for public release.
             </p>
 
@@ -80,81 +67,251 @@
           <div class="hero-visual" aria-hidden="true">
             <svg class="kiln-illustration" viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg">
               <!-- Ground line -->
-              <line x1="24" y1="208" x2="256" y2="208" stroke="var(--border-strong)" stroke-width="2" stroke-linecap="round"/>
+              <line x1="24" y1="208" x2="256" y2="208" stroke="var(--border-strong)" stroke-width="2"
+                stroke-linecap="round" />
 
               <!-- Subtle plume -->
-              <path d="M168 48 C168 38, 178 36, 182 28 C186 20, 198 20, 204 14" stroke="var(--accent-soft-stroke)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6" class="smoke-line"/>
-              <path d="M174 54 C178 46, 188 46, 194 38" stroke="var(--accent-soft-stroke)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 5" class="smoke-line-delayed"/>
+              <path d="M168 48 C168 38, 178 36, 182 28 C186 20, 198 20, 204 14" stroke="var(--accent-soft-stroke)"
+                stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6" class="smoke-line" />
+              <path d="M174 54 C178 46, 188 46, 194 38" stroke="var(--accent-soft-stroke)" stroke-width="2"
+                stroke-linecap="round" stroke-dasharray="3 5" class="smoke-line-delayed" />
 
               <!-- Chimney -->
-              <path d="M156 62 L176 62 L182 146 L150 146 Z" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
-              <rect x="153" y="56" width="26" height="6" rx="2" fill="var(--accent)"/>
-              <line x1="154" y1="84" x2="178" y2="84" stroke="var(--border-strong)" stroke-width="1.5"/>
-              <line x1="152" y1="108" x2="180" y2="108" stroke="var(--border-strong)" stroke-width="1.5"/>
+              <path d="M156 62 L176 62 L182 146 L150 146 Z" fill="var(--surface-elevated)" stroke="var(--accent)"
+                stroke-width="2" stroke-linejoin="round" />
+              <rect x="153" y="56" width="26" height="6" rx="2" fill="var(--accent)" />
+              <line x1="154" y1="84" x2="178" y2="84" stroke="var(--border-strong)" stroke-width="1.5" />
+              <line x1="152" y1="108" x2="180" y2="108" stroke="var(--border-strong)" stroke-width="1.5" />
 
               <!-- Main kiln body -->
-              <path d="M56 146 L224 146 L236 208 L44 208 Z" fill="var(--surface-elevated)" stroke="var(--text-primary)" stroke-width="2" stroke-linejoin="round"/>
-              <rect x="52" y="140" width="176" height="8" rx="3" fill="var(--accent)"/>
+              <path d="M56 146 L224 146 L236 208 L44 208 Z" fill="var(--surface-elevated)" stroke="var(--text-primary)"
+                stroke-width="2" stroke-linejoin="round" />
+              <rect x="52" y="140" width="176" height="8" rx="3" fill="var(--accent)" />
 
               <!-- Brick courses inside kiln body -->
-              <rect x="64" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
-              <rect x="93" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
-              <rect x="163" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
-              <rect x="192" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+              <rect x="64" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" />
+              <rect x="93" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65" />
+              <rect x="163" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" />
+              <rect x="192" y="158" width="24" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65" />
 
-              <rect x="56" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
-              <rect x="79" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
-              <rect x="177" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)"/>
-              <rect x="206" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65"/>
+              <rect x="56" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65" />
+              <rect x="79" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)" />
+              <rect x="177" y="172" width="24" height="9" rx="1.5" fill="var(--accent-muted)" />
+              <rect x="206" y="172" width="18" height="9" rx="1.5" fill="var(--accent-muted)" opacity="0.65" />
 
               <!-- Kiln arch -->
-              <path d="M118 208 L118 178 C118 165.85 127.85 156 140 156 C152.15 156 162 165.85 162 178 L162 208 Z" fill="var(--arch-fill)" stroke="var(--accent)" stroke-width="2"/>
-              <path d="M126 208 L126 181 C126 173.27 132.27 167 140 167 C147.73 167 154 173.27 154 181 L154 208 Z" fill="var(--accent)" opacity="0.22"/>
+              <path d="M118 208 L118 178 C118 165.85 127.85 156 140 156 C152.15 156 162 165.85 162 178 L162 208 Z"
+                fill="var(--arch-fill)" stroke="var(--accent)" stroke-width="2" />
+              <path d="M126 208 L126 181 C126 173.27 132.27 167 140 167 C147.73 167 154 173.27 154 181 L154 208 Z"
+                fill="var(--accent)" opacity="0.22" />
 
               <!-- Stacked bricks beside kiln -->
-              <rect x="44" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.85"/>
-              <rect x="70" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.55"/>
-              <rect x="56" y="102" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.7"/>
+              <rect x="44" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.85" />
+              <rect x="70" y="114" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.55" />
+              <rect x="56" y="102" width="22" height="9" rx="1.5" fill="var(--accent)" opacity="0.7" />
             </svg>
           </div>
         </div>
       </section>
 
-      <section class="upcoming" aria-labelledby="upcoming-heading">
-        <h2 id="upcoming-heading" class="section-heading">What’s Coming Soon</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
-              </svg>
-            </div>
-            <h3>Study Overview</h3>
-            <p>Background, research objectives, and methodology behind the Brick Kiln Study.</p>
-          </article>
+      <section class="relevant-links" aria-labelledby="links-heading">
+        <h2 id="links-heading" class="section-heading">Relevant Website Links</h2>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
-                <line x1="9" y1="3" x2="9" y2="18"/>
-                <line x1="15" y1="6" x2="15" y2="21"/>
+        <div class="links-grid">
+          <a class="link-card" href="https://woodsinstitute.getodk.cloud/login" target="_blank"
+            rel="noopener noreferrer">
+            <div class="link-card-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+                  <polyline points="10 17 15 12 10 7" />
+                  <line x1="15" y1="12" x2="3" y2="12" />
+                </svg>
+              </div>
+              <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
               </svg>
             </div>
-            <h3>Spatial Mapping</h3>
-            <p>Interactive views and regional distributions of surveyed kiln sites.</p>
-          </article>
+            <h3>ODK Login Page</h3>
+            <p class="link-url">woodsinstitute.getodk.cloud</p>
+          </a>
 
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3v18h18"/>
-                <path d="m19 9-5 5-4-4-3 3"/>
+          <a class="link-card" href="https://activities.brickkilnstudy.online" target="_blank"
+            rel="noopener noreferrer">
+            <div class="link-card-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                  <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                  <rect x="3" y="16" width="7" height="5" rx="1.5" />
+                </svg>
+              </div>
+              <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
               </svg>
             </div>
-            <h3>Data &amp; Reports</h3>
-            <p>Key analytical findings, summaries, and downloadable study documentation.</p>
-          </article>
+            <h3>Daily Activities Dashboard</h3>
+            <p class="link-url">activities.brickkilnstudy.online</p>
+          </a>
+
+          <a class="link-card" href="https://baseline.brickkilnstudy.online" target="_blank" rel="noopener noreferrer">
+            <div class="link-card-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" />
+                  <path d="m19 9-5 5-4-4-3 3" />
+                </svg>
+              </div>
+              <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <h3>Baseline Data Collection Monitoring</h3>
+            <p class="link-url">baseline.brickkilnstudy.online</p>
+          </a>
+
+          <a class="link-card link-card-wide" href="https://bill.brickkilnstudy.online" target="_blank"
+            rel="noopener noreferrer">
+            <div class="link-card-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="8" y1="13" x2="16" y2="13" />
+                  <line x1="8" y1="17" x2="13" y2="17" />
+                </svg>
+              </div>
+              <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <h3>Conveyance Bill Submission</h3>
+            <p class="link-url">bill.brickkilnstudy.online</p>
+          </a>
+
+          <a class="link-card link-card-wide" href="https://dw.brickkilnstudy.online" target="_blank"
+            rel="noopener noreferrer">
+            <div class="link-card-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <polyline points="12 7 12 12 15.5 14" />
+                </svg>
+              </div>
+              <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <h3>DW Timesheet</h3>
+            <p class="link-url">dw.brickkilnstudy.online</p>
+          </a>
+        </div>
+
+        <div class="maps-panel">
+          <div class="maps-header">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+                <line x1="9" y1="3" x2="9" y2="18" />
+                <line x1="15" y1="6" x2="15" y2="21" />
+              </svg>
+            </div>
+            <div>
+              <h3>Brick Kiln Map Locations</h3>
+              <p>View surveyed brick kiln locations across the four study districts.</p>
+            </div>
+          </div>
+
+          <div class="district-grid">
+            <a class="district-link"
+              href="https://www.google.com/maps/d/edit?hl=en&amp;mid=1C-uyzvft6cwRgZF8KPkimZYSwyudxR4&amp;ll=24.316782970240794%2C90.88899785000001&amp;z=11"
+              target="_blank" rel="noopener noreferrer">
+              <span class="district-info">
+                <svg class="pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Kishoreganj</span>
+              </span>
+              <svg class="external-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a class="district-link"
+              href="https://www.google.com/maps/d/edit?hl=en&amp;mid=11nSH0MrVBeqAzhR8JgvPg8I4Ucaynhc&amp;ll=24.030853427430607%2C90.76864265&amp;z=11"
+              target="_blank" rel="noopener noreferrer">
+              <span class="district-info">
+                <svg class="pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Narsingdi</span>
+              </span>
+              <svg class="external-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a class="district-link"
+              href="https://www.google.com/maps/d/edit?hl=en&amp;mid=1owdrQnO6EKPii4B_3jvNKQCODiPAhHM&amp;ll=24.667676104907947%2C90.48128524999997&amp;z=10"
+              target="_blank" rel="noopener noreferrer">
+              <span class="district-info">
+                <svg class="pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Mymensingh</span>
+              </span>
+              <svg class="external-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a class="district-link"
+              href="https://www.google.com/maps/d/edit?hl=en&amp;mid=1E8XB8R6DkRrWKHz9nUJfmMgVR16wIe0&amp;ll=23.727791811607784%2C90.52964316666667&amp;z=11"
+              target="_blank" rel="noopener noreferrer">
+              <span class="district-info">
+                <svg class="pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Narayanganj</span>
+              </span>
+              <svg class="external-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
         </div>
       </section>
     </div>
@@ -163,10 +320,11 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year">2026</span> Brick Kiln Study. All rights reserved.</p>
-      <p class="footer-note">Please check back soon for the full launch.</p>
+      <p class="footer-note">More Features Coming Soon!</p>
     </div>
   </footer>
 
   <script src="script.js" defer></script>
 </body>
+
 </html>
